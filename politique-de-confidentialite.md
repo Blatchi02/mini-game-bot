@@ -27,7 +27,7 @@ Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effa
 
 ## 5. Responsable du traitement
 
-Erwan Hautson (particulier, identifiant Discord 353524213295874060) — theminigamesdiscordbot@gmail.com
+Blatchi (particulier, identifiant Discord 353524213295874060) — theminigamesdiscordbot@gmail.com
 
 ---
 

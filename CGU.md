@@ -4,7 +4,7 @@ Dernière mise à jour : 13 décembre 2026 · Version 2.0
 
 Ces conditions régissent l'utilisation du bot Discord **Mini-game bot#1053** (le « Bot »). En l'utilisant, tu acceptes ces conditions ainsi que les Conditions d'utilisation et la politique pour développeurs de Discord.
 
-Éditeur : Erwan Hautson (particulier, identifiant Discord 353524213295874060) — Contact : theminigamesdiscordbot@gmail.com
+Éditeur : Blatchi (particulier, identifiant Discord 353524213295874060) — Contact : theminigamesdiscordbot@gmail.com
 
 ## 1. Accès au service et âge minimum
 
